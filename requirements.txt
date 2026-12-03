@@ -1,0 +1,13 @@
+nonebot2[fastapi]>=2.5,<3
+nonebot-adapter-onebot>=2.4,<3
+nonebot-plugin-apscheduler>=0.5,<1
+openai>=3,<4
+httpx2>=2,<3
+python-dotenv>=1.1,<2
+pypinyin>=0.55,<1
+Pillow>=10,<13
+loguru>=0.7,<1
+pydantic-settings>=2,<3
+beautifulsoup4>=4.12,<5
+pypdfium2>=5.15,<6
+python-docx>=1.2,<2
